@@ -8,6 +8,8 @@
 
 > **模型权重不在任何仓库内。** 见 [模型资产放哪里](#模型资产放哪里)。
 
+> **想直接下载构建产物？** → [鸿蒙端 Release v0.1.0（无签名 HAP）](https://github.com/CI404/vits-studio-harmony/releases/tag/v0.1.0) · [桌面端 Release v0.1.0（Windows 整包）](https://github.com/CI404/vits-studio-desktop/releases/tag/v0.1.0)
+
 ---
 
 ## 1. 三个仓库的关系
