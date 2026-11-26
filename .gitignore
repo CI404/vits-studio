@@ -1,0 +1,43 @@
+# 本仓库只放文档；两个子仓库由 git submodule 管理，不要当普通目录提交。
+# 下面这些规则是「防误提交」兜底。
+
+# ── 模型权重绝不入库（体积 + 版权，见 NOTICE.md）──
+*.pth
+*.ckpt
+*.pt
+*.safetensors
+*.onnx
+*.ms
+*.mnn
+*.npz
+*.npy
+
+# ── 证据 / 日志（截图与录音可能含设备信息与个人信息）──
+docs/evidence/
+logs/
+*.log
+
+# ── 构建产物与缓存 ──
+dist/
+build/
+out/
+__pycache__/
+*.py[cod]
+node_modules/
+oh_modules/
+.hvigor/
+.cxx/
+
+# ── 签名材料（任何情况下都不入库）──
+*.p12
+*.cer
+*.p7b
+*.csr
+
+# ── 编辑器 / 系统 ──
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
