@@ -1,0 +1,6 @@
+[submodule "vits-studio-desktop"]
+	path = vits-studio-desktop
+	url = https://github.com/CI404/vits-studio-desktop.git
+[submodule "vits-studio-harmony"]
+	path = vits-studio-harmony
+	url = https://github.com/CI404/vits-studio-harmony.git
