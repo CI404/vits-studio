@@ -1,3 +1,8 @@
+## 技术文章
+
+- [为鸿蒙生态补一块砖：端侧语音合成全链路实践](https://github.com/CI404/vits-studio-harmony/blob/main/docs/ARTICLE_HarmonyOS%E7%AB%AF%E4%BE%A7TTS.md) —— 8 个端侧工程坑的完整记录（NAPI 死锁、add_blank、NonZero/GatherND、分档、G2P、时长头、NPU 实测）
+
+---
 # VITS Studio · 从经典 VITS 到现代端到端角色语音合成
 
 > 把 2021 年的经典 VITS（22.05 kHz / MoeGoe 推理）角色模型，升级为现代 **GPT-SoVITS v2Pro** 模型，
